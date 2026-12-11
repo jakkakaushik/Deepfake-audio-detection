@@ -1,0 +1,93 @@
+2026-03-06 10:56:10 [INFO    ] deepfake_detector: Logger initialised — writing to C:\Users\kaush\OneDrive\Deepfake Detector\logs\detector.log
+2026-03-06 10:56:10 [INFO    ] deepfake_detector.inference: Using device: cpu
+2026-03-06 10:56:10 [INFO    ] deepfake_detector.inference: Loading AASIST model from: C:\Users\kaush\OneDrive\Deepfake Detector\model\pretrained_aasist.pth
+2026-03-06 10:56:10 [INFO    ] deepfake_detector.inference: AASIST model loaded successfully.
+2026-03-06 10:56:10 [INFO    ] deepfake_detector.ssl: Loading Wav2Vec2 base model …
+2026-03-06 10:56:14 [WARNING ] deepfake_detector.ssl: SSLDetector.classifier is randomly initialised. ssl_score ≈ 0.5 until training is complete.
+2026-03-06 10:56:14 [WARNING ] deepfake_detector.inference: SSLDetector loaded but its classification head is untrained. ssl_score will be ~0.5 and is excluded from the final decision.
+2026-03-06 10:56:28 [INFO    ] deepfake_detector.inference: ▶ STAGE START  [analyze_audio]  file=tmpm86j_o60
+2026-03-06 10:56:28 [INFO    ] deepfake_detector.inference: ▶ STAGE START  [aasist_inference]  file=tmpm86j_o60
+2026-03-06 10:56:29 [DEBUG   ] deepfake_detector.inference:   raw logits : [[-1.3776534795761108, 0.5738011002540588]]
+2026-03-06 10:56:29 [DEBUG   ] deepfake_detector.inference:   probs      : [[0.12439482659101486, 0.8756051063537598]]
+2026-03-06 10:56:29 [INFO    ] deepfake_detector.inference:   AASIST fake score: 0.1244
+2026-03-06 10:56:29 [INFO    ] deepfake_detector.inference:   → label: REAL
+2026-03-06 10:56:29 [INFO    ] deepfake_detector.inference: ✔ STAGE END    [aasist_inference]  duration=1162.1 ms
+2026-03-06 10:56:30 [DEBUG   ] deepfake_detector.ssl: SSL raw score: 0.4978
+2026-03-06 10:56:30 [INFO    ] deepfake_detector.inference:   SSL score (untrained): 0.4978
+2026-03-06 10:56:30 [INFO    ] deepfake_detector.inference: PREDICTION  file=tmpm86j_o60                     label=REAL        final=0.1244  aasist=0.1244  ssl=0.4978
+2026-03-06 10:56:30 [INFO    ] deepfake_detector.inference: ✔ STAGE END    [analyze_audio]  duration=1356.7 ms
+2026-03-06 10:56:30 [DEBUG   ] deepfake_detector.explanation: Explanation reasons: ['AASIST found no significant artifacts — audio matches natural speech (score: 0.12)', 'SSL model is not yet trained — SSL evidence excluded from analysis.']
+2026-03-06 10:57:01 [INFO    ] deepfake_detector.inference: ▶ STAGE START  [analyze_audio]  file=tmpmgsnw_44
+2026-03-06 10:57:01 [INFO    ] deepfake_detector.inference: ▶ STAGE START  [aasist_inference]  file=tmpmgsnw_44
+2026-03-06 10:57:02 [DEBUG   ] deepfake_detector.inference:   raw logits : [[-0.8227070569992065, 0.09102609753608704]]
+2026-03-06 10:57:02 [DEBUG   ] deepfake_detector.inference:   probs      : [[0.2862365245819092, 0.7137634754180908]]
+2026-03-06 10:57:02 [INFO    ] deepfake_detector.inference:   AASIST fake score: 0.2862
+2026-03-06 10:57:02 [INFO    ] deepfake_detector.inference:   → label: REAL
+2026-03-06 10:57:02 [INFO    ] deepfake_detector.inference: ✔ STAGE END    [aasist_inference]  duration=129.1 ms
+2026-03-06 10:57:02 [DEBUG   ] deepfake_detector.ssl: SSL raw score: 0.4889
+2026-03-06 10:57:02 [INFO    ] deepfake_detector.inference:   SSL score (untrained): 0.4889
+2026-03-06 10:57:02 [INFO    ] deepfake_detector.inference: PREDICTION  file=tmpmgsnw_44                     label=REAL        final=0.2862  aasist=0.2862  ssl=0.4889
+2026-03-06 10:57:02 [INFO    ] deepfake_detector.inference: ✔ STAGE END    [analyze_audio]  duration=226.7 ms
+2026-03-06 10:57:02 [DEBUG   ] deepfake_detector.explanation: Explanation reasons: ['AASIST found no significant artifacts — audio matches natural speech (score: 0.29)', 'SSL model is not yet trained — SSL evidence excluded from analysis.']
+2026-03-06 10:57:08 [INFO    ] deepfake_detector.inference: ▶ STAGE START  [analyze_audio]  file=tmp3bky02ds
+2026-03-06 10:57:08 [INFO    ] deepfake_detector.inference: ▶ STAGE START  [aasist_inference]  file=tmp3bky02ds
+2026-03-06 10:57:08 [DEBUG   ] deepfake_detector.inference:   raw logits : [[-1.0933371782302856, 0.7347911596298218]]
+2026-03-06 10:57:08 [DEBUG   ] deepfake_detector.inference:   probs      : [[0.1384613960981369, 0.8615385890007019]]
+2026-03-06 10:57:08 [INFO    ] deepfake_detector.inference:   AASIST fake score: 0.1385
+2026-03-06 10:57:08 [INFO    ] deepfake_detector.inference:   → label: REAL
+2026-03-06 10:57:08 [INFO    ] deepfake_detector.inference: ✔ STAGE END    [aasist_inference]  duration=113.2 ms
+2026-03-06 10:57:08 [DEBUG   ] deepfake_detector.ssl: SSL raw score: 0.4866
+2026-03-06 10:57:08 [INFO    ] deepfake_detector.inference:   SSL score (untrained): 0.4866
+2026-03-06 10:57:08 [INFO    ] deepfake_detector.inference: PREDICTION  file=tmp3bky02ds                     label=REAL        final=0.1385  aasist=0.1385  ssl=0.4866
+2026-03-06 10:57:08 [INFO    ] deepfake_detector.inference: ✔ STAGE END    [analyze_audio]  duration=218.8 ms
+2026-03-06 10:57:08 [DEBUG   ] deepfake_detector.explanation: Explanation reasons: ['AASIST found no significant artifacts — audio matches natural speech (score: 0.14)', 'SSL model is not yet trained — SSL evidence excluded from analysis.']
+2026-03-06 10:57:14 [INFO    ] deepfake_detector.inference: ▶ STAGE START  [analyze_audio]  file=tmpe9twvmwb
+2026-03-06 10:57:14 [INFO    ] deepfake_detector.inference: ▶ STAGE START  [aasist_inference]  file=tmpe9twvmwb
+2026-03-06 10:57:14 [DEBUG   ] deepfake_detector.inference:   raw logits : [[0.1043955385684967, -1.0847879648208618]]
+2026-03-06 10:57:14 [DEBUG   ] deepfake_detector.inference:   probs      : [[0.7665949463844299, 0.2334049791097641]]
+2026-03-06 10:57:14 [INFO    ] deepfake_detector.inference:   AASIST fake score: 0.7666
+2026-03-06 10:57:14 [INFO    ] deepfake_detector.inference:   → label: FAKE
+2026-03-06 10:57:14 [INFO    ] deepfake_detector.inference: ✔ STAGE END    [aasist_inference]  duration=109.9 ms
+2026-03-06 10:57:14 [DEBUG   ] deepfake_detector.ssl: SSL raw score: 0.4988
+2026-03-06 10:57:14 [INFO    ] deepfake_detector.inference:   SSL score (untrained): 0.4988
+2026-03-06 10:57:14 [INFO    ] deepfake_detector.inference: PREDICTION  file=tmpe9twvmwb                     label=FAKE        final=0.7666  aasist=0.7666  ssl=0.4988
+2026-03-06 10:57:14 [INFO    ] deepfake_detector.inference: ✔ STAGE END    [analyze_audio]  duration=210.2 ms
+2026-03-06 10:57:14 [DEBUG   ] deepfake_detector.explanation: Explanation reasons: ['AASIST detected spectral artifacts typical of AI-generated speech (score: 0.77)', 'SSL model is not yet trained — SSL evidence excluded from analysis.']
+2026-03-06 10:57:20 [INFO    ] deepfake_detector.inference: ▶ STAGE START  [analyze_audio]  file=tmpusfru73j
+2026-03-06 10:57:20 [INFO    ] deepfake_detector.inference: ▶ STAGE START  [aasist_inference]  file=tmpusfru73j
+2026-03-06 10:57:20 [DEBUG   ] deepfake_detector.inference:   raw logits : [[-1.3776534795761108, 0.5738011002540588]]
+2026-03-06 10:57:20 [DEBUG   ] deepfake_detector.inference:   probs      : [[0.12439482659101486, 0.8756051063537598]]
+2026-03-06 10:57:20 [INFO    ] deepfake_detector.inference:   AASIST fake score: 0.1244
+2026-03-06 10:57:20 [INFO    ] deepfake_detector.inference:   → label: REAL
+2026-03-06 10:57:20 [INFO    ] deepfake_detector.inference: ✔ STAGE END    [aasist_inference]  duration=108.9 ms
+2026-03-06 10:57:20 [DEBUG   ] deepfake_detector.ssl: SSL raw score: 0.4978
+2026-03-06 10:57:20 [INFO    ] deepfake_detector.inference:   SSL score (untrained): 0.4978
+2026-03-06 10:57:20 [INFO    ] deepfake_detector.inference: PREDICTION  file=tmpusfru73j                     label=REAL        final=0.1244  aasist=0.1244  ssl=0.4978
+2026-03-06 10:57:20 [INFO    ] deepfake_detector.inference: ✔ STAGE END    [analyze_audio]  duration=206.1 ms
+2026-03-06 10:57:20 [DEBUG   ] deepfake_detector.explanation: Explanation reasons: ['AASIST found no significant artifacts — audio matches natural speech (score: 0.12)', 'SSL model is not yet trained — SSL evidence excluded from analysis.']
+2026-03-06 10:57:30 [INFO    ] deepfake_detector.inference: ▶ STAGE START  [analyze_audio]  file=tmpkn6_n5jt
+2026-03-06 10:57:30 [INFO    ] deepfake_detector.inference: ▶ STAGE START  [aasist_inference]  file=tmpkn6_n5jt
+2026-03-06 10:57:31 [DEBUG   ] deepfake_detector.inference:   raw logits : [[-2.774660587310791, 1.275916576385498]]
+2026-03-06 10:57:31 [DEBUG   ] deepfake_detector.inference:   probs      : [[0.017114322632551193, 0.9828857183456421]]
+2026-03-06 10:57:31 [INFO    ] deepfake_detector.inference:   AASIST fake score: 0.0171
+2026-03-06 10:57:31 [INFO    ] deepfake_detector.inference:   → label: REAL
+2026-03-06 10:57:31 [INFO    ] deepfake_detector.inference: ✔ STAGE END    [aasist_inference]  duration=109.7 ms
+2026-03-06 10:57:31 [DEBUG   ] deepfake_detector.ssl: SSL raw score: 0.5092
+2026-03-06 10:57:31 [INFO    ] deepfake_detector.inference:   SSL score (untrained): 0.5092
+2026-03-06 10:57:31 [INFO    ] deepfake_detector.inference: PREDICTION  file=tmpkn6_n5jt                     label=REAL        final=0.0171  aasist=0.0171  ssl=0.5092
+2026-03-06 10:57:31 [WARNING ] deepfake_detector.inference: CONFIDENCE TOO LOW  score=0.017114 — prediction may be unreliable. Check for NaN in features or model input.
+2026-03-06 10:57:31 [INFO    ] deepfake_detector.inference: ✔ STAGE END    [analyze_audio]  duration=203.3 ms
+2026-03-06 10:57:31 [DEBUG   ] deepfake_detector.explanation: Explanation reasons: ['AASIST found no significant artifacts — audio matches natural speech (score: 0.02)', 'SSL model is not yet trained — SSL evidence excluded from analysis.']
+2026-03-06 10:57:45 [INFO    ] deepfake_detector.inference: ▶ STAGE START  [analyze_audio]  file=tmpnsxh30k4
+2026-03-06 10:57:45 [INFO    ] deepfake_detector.inference: ▶ STAGE START  [aasist_inference]  file=tmpnsxh30k4
+2026-03-06 10:57:45 [DEBUG   ] deepfake_detector.inference:   raw logits : [[-3.1995439529418945, 1.5446534156799316]]
+2026-03-06 10:57:45 [DEBUG   ] deepfake_detector.inference:   probs      : [[0.008626971393823624, 0.9913730621337891]]
+2026-03-06 10:57:45 [INFO    ] deepfake_detector.inference:   AASIST fake score: 0.0086
+2026-03-06 10:57:45 [INFO    ] deepfake_detector.inference:   → label: REAL
+2026-03-06 10:57:45 [INFO    ] deepfake_detector.inference: ✔ STAGE END    [aasist_inference]  duration=149.9 ms
+2026-03-06 10:57:45 [DEBUG   ] deepfake_detector.ssl: SSL raw score: 0.5016
+2026-03-06 10:57:45 [INFO    ] deepfake_detector.inference:   SSL score (untrained): 0.5016
+2026-03-06 10:57:45 [INFO    ] deepfake_detector.inference: PREDICTION  file=tmpnsxh30k4                     label=REAL        final=0.0086  aasist=0.0086  ssl=0.5016
+2026-03-06 10:57:45 [WARNING ] deepfake_detector.inference: CONFIDENCE TOO LOW  score=0.008627 — prediction may be unreliable. Check for NaN in features or model input.
+2026-03-06 10:57:45 [INFO    ] deepfake_detector.inference: ✔ STAGE END    [analyze_audio]  duration=282.4 ms
+2026-03-06 10:57:45 [DEBUG   ] deepfake_detector.explanation: Explanation reasons: ['AASIST found no significant artifacts — audio matches natural speech (score: 0.01)', 'SSL model is not yet trained — SSL evidence excluded from analysis.']
